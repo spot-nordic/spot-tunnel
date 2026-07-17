@@ -1,0 +1,8 @@
+{
+    email depquran12@gmail.com
+    acme_ca https://acme.zerossl.com/v2/DV90
+}
+
+smscolor.com, www.smscolor.com {
+    reverse_proxy spot-nordic-router:80
+}
